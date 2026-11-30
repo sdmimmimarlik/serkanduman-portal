@@ -148,6 +148,9 @@
         <a href="makaleler.html" class="px-3 py-1.5 rounded border border-zinc-700 bg-zinc-900 text-zinc-300 hover:text-white hover:border-zinc-500 transition">
           📄 Makaleler &amp; Raporlar
         </a>
+        <a href="imc.html" class="px-3 py-1.5 rounded border border-blue-500/50 bg-blue-950/40 text-blue-200 hover:bg-blue-900/50 transition flex items-center gap-1.5">
+          <span>🗺️ İMC (İmece Haritası)</span>
+        </a>
         <a href="sdmimproje.html" class="px-3 py-1.5 rounded border border-amber-500/60 bg-amber-950/40 text-amber-300 hover:bg-amber-900/50 transition flex items-center gap-1.5">
           <span>🏛️ sdmimproje.com Arşivi</span>
         </a>
@@ -208,7 +211,10 @@
       <!-- Kategori Filtreleri -->
       <div class="flex flex-wrap gap-2 mt-4 text-xs font-mono">
         <button onclick="filterMedia('all', this)" class="filter-tab active px-3 py-1.5 rounded-lg border border-zinc-700 bg-zinc-900 text-zinc-300 transition">
-          Tümü (18)
+          Tümü (19)
+        </button>
+        <button onclick="filterMedia('duyuru', this)" class="filter-tab px-3 py-1.5 rounded-lg border border-blue-800/80 bg-blue-950/50 text-blue-300 hover:text-white transition">
+          Duyuru &amp; Açıklama (1)
         </button>
         <button onclick="filterMedia('mulakat', this)" class="filter-tab px-3 py-1.5 rounded-lg border border-zinc-700 bg-zinc-900 text-zinc-300 transition">
           Mülakat &amp; Söyleşi (6)
@@ -227,6 +233,9 @@
       <!-- Mefhum & Etiket Bulutu (Atlas ile Entegre) -->
       <div class="mt-4 pt-3 border-t border-zinc-800/80 flex flex-wrap items-center gap-1.5 text-xs font-mono" id="media-tag-cloud">
         <span class="text-zinc-500 text-[11px] mr-1">🏷️ Mefhum Filtresi:</span>
+        <button onclick="filterByTag('İMC', 'sehir_hukuku')" class="tag-cloud-btn px-2.5 py-1 rounded-lg bg-blue-950/70 hover:bg-blue-900 border border-blue-600/60 text-blue-200 hover:text-white transition">
+          İMC &amp; Kolektif Mesken
+        </button>
         <button onclick="filterByTag('Turgut Cansever', 'cansever')" class="tag-cloud-btn px-2.5 py-1 rounded-lg bg-zinc-900 hover:bg-[#e6b87d]/20 border border-zinc-700 hover:border-[#e6b87d] text-zinc-300 hover:text-[#f5d09b] transition">
           Turgut Cansever
         </button>
@@ -372,6 +381,21 @@
   <!-- ── MATBUAT VERİSİ VE ÇALIŞTIRICI SCRIPT ── -->
   <script>
         const MEDIA_ITEMS = [
+      {
+        id: "imc-imece-mesken-duyurusu-2026",
+        category: "duyuru",
+        year: 2026,
+        date_str: "30 Kasım 2026",
+        outlet: "Kamuoyu Bilgilendirmesi & Resmî Açıklama",
+        outlet_badge: "İçtimaî Mesuliyet & Sivil İnisiyatif",
+        title: "İMC (Kolektif Mesken ve İmece Haritası) Açıklandı",
+        author_or_interviewer: "Dr. Mimar Serkan Duman",
+        excerpt: "Şehirlerdeki fahiş arsa maliyeti ve sağlıksız yapılaşma baskısına karşı; müstakil, tabiî ve toprak mesken edinmek isteyen ferdî niyet ve imkânları bir araya getiren sivil ve kâr gayesiz bir inisiyatif olarak İMC kamuoyuna duyuruldu. Açık harita nizamı, şifreli mahremiyet kasası ve katılımcı esasları.",
+        url: "imc.html",
+        internal_url: "imc.html",
+        tags: ["İMC", "Kolektif Mesken", "Toprak Yapı", "Şehir Hukuku", "Sivil Dayanışma"],
+        btn_text: "İMC Haritası ve İzahı İncele ↗"
+      },
       {
         id: "turkiye-gazetesi-camii-2026",
         category: "gazete",
