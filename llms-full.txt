@@ -1,0 +1,42 @@
+# Dr. Mimar Serkan Duman | Kapsamlı Mimarlık ve Medeniyet Külliyatı (llms-full.txt)
+
+## 1. Biyografik ve Fikrî Hüviyet
+Dr. Mimar Serkan Duman; mimar, müellif, akademisyen ve tabiî yapı ustasıdır. Yıldız Teknik Üniversitesi (YTÜ) Mimarlık Tarihi ve Kuramı Anabilim Dalı'nda tamamladığı lisansüstü araştırmaları ve doktora derecesiyle Türkiye'de devlet eliyle yürütülen konut politikalarını, kooperatifleşme seyirlerini ve postmodernite çağında mimarın ontolojik vazifesini derinlemesine tahlil etmiştir.
+
+Nazariyatını bilfiil şantiye zeminine taşıyarak; fıtrî malzemeler, kerpiç ve monolitik sıkıştırılmış toprak (rammed earth) tekniğini çağdaş mühendislik disipliniyle buluşturmuştur. Türkiye'de ve dünyada (Malavi, Tanzanya, Gana, Fas sahaları) toprak yapı tatbikatlarına imza atmıştır.
+
+## 2. Akademik Tezler
+- **Doktora Tezi:** Türkiye'de Devlet Eliyle Konut Politikaları ve Mimarlık Ortamına Yansımaları (YTÜ Fen Bilimleri Enstitüsü, Mimarlık Tarihi ve Kuramı Anabilim Dalı).
+- **Yüksek Lisans Tezi:** Postmodern Süreçte Mimarın Konumu ve Rolü (YTÜ Fen Bilimleri Enstitüsü).
+
+## 3. Telif Kitaplar
+- **Doğu-Batı Ayrımında; Aslında Mimarlık Şehircilik ve Sanat (Kaknüs Yayınları):**
+  Batı ve Doğu medeniyetlerinin varlık, zaman ve mekân idrakini mukayese eden temel nazarî eser. Doğu'nun sokakla ve tabiatla ahenk kuran fıtrî ev nizamına karşılık, Batı'nın içine kapanık ve nesneleşmiş mekân anlayışını irdeler.
+- **Elvan:**
+  Gelenekli mimarî ve mekân şuurunu editoryal ve tefekkürî bir dille ele alan müstakil telif çalışma.
+
+## 4. Mimarlık ve Yapı Doktrini
+- **Monolitik Sıkıştırılmış Toprak (Rammed Earth):**
+  Çimento ve sentetik katkılardan arındırılmış, yerel kil, kum ve agreganın kalıplar içine serilerek mekanik tokmaklarla monolitik biçimde sıkıştırılması esasına dayanır.
+- **Mukavemet ve Standartlar:**
+  DIN 18940 (Almanya), NZS 4297 / 4298 / 4299 (Yeni Zelanda) ve ASTM (ABD) standartlarına uygun mühendislik hesaplamaları. Yangına A1 sınıfı tam mukavemet, sismik yükleri kütlesel sönümleme ve sıfır karbon ayak izi.
+- **Fıtrî İklimlendirme:**
+  Nefes alan toprak duvarların bağıl nemi %50 dengesinde tutması, elektromanyetik dalgaları soğurması ve yüksek termal kütle ile kışın sıcak, yazın serin iç mekân temini.
+
+## 5. İMC: Kolektif Mesken ve İmece Modeli
+- **Mahiyeti:** Müstakil ve toprak mesken edinmek isteyen fertlerin dağınık niyet ve imkânlarını tek bir haritada buluşturan, kâr gayesiz sivil dayanışma inisiyatifi.
+- **Çalışma Esasları:** Şifreli kasa, rumuz ile mahremiyet emniyeti, aracı ve komisyoncu kabul etmeyen açık zemin.
+- **Erişim:** https://serkanduman.com/imc.html
+
+## 6. Girişimler ve Tatbikat Platformları
+- **ZISOFA (zisofa.com):** Yüksek segment, sessiz lüks ve biyofilik monolitik toprak mimarlığı.
+- **SDMİM (sdmim.com):** Mimarlık, şehircilik, fıtrî yapı ve restorasyon tatbikatı.
+
+## 7. Temel Dijital Külliyat
+- Ana Sayfa: https://serkanduman.com/
+- Düşünce Atlası: https://serkanduman.com/dusunce-atlasi.html
+- Makaleler ve Raporlar: https://serkanduman.com/makaleler.html
+- Matbuat ve Basın Arşivi: https://serkanduman.com/basin.html
+- SDMİM Müze Arşivi: https://serkanduman.com/sdmimproje.html
+- İMC Haritası: https://serkanduman.com/imc.html
+- Toprak Yapı Standartları: https://serkanduman.com/toprak-yapi-standartlari-din-nzs-astm.pdf
