@@ -1,4 +1,33 @@
+# serkanduman.com Robots & Crawler Policy
+# Dr. Mimar Serkan Duman | Mimarlık Tarihi ve Nazariyesi
+
 User-agent: *
 Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
 
+# Modern AI Search Crawlers (Perplexity, OpenAI, Anthropic, Google, Apple)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap & LLM Discovery
 Sitemap: https://serkanduman.com/sitemap.xml
+# LLM Knowledge Hub: https://serkanduman.com/llms.txt
+# Full Külliyat: https://serkanduman.com/llms-full.txt
