@@ -5,12 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>İMC | Fıtrî Mesken Ağı ve Cihanşümul Talep Haritası | SDMIM - Dr. Mimar Serkan Duman</title>
   <meta name="description" content="İMC: Fıtrî ve toprak mesken edinme niyetindeki cihanşümul ve yerel talebi görünür kılan, dağınık iradeleri tek bir haritada buluşturan bağımsız dayanışma ağı.">
-  <link rel="canonical" href="https://sdmim.com/imc">
+  <link rel="canonical" href="https://serkanduman.com/imc.html">
+  <link rel="alternate" type="text/plain" href="https://serkanduman.com/llms.txt" title="LLM Context">
   <!-- Open Graph / Sosyal Medya Önizleme -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SDMIM">
-  <meta property="og:url" content="https://sdmim.com/imc">
-  <meta property="og:title" content="İMC | Kolektif Mesken ve İmece Haritası | SDMIM">
+  <meta property="og:site_name" content="Dr. Mimar Serkan Duman">
+  <meta property="og:url" content="https://serkanduman.com/imc.html">
+  <meta property="og:title" content="İMC | Kolektif Mesken ve İmece Haritası | Dr. Mimar Serkan Duman">
   <meta property="og:description" content="Müstakil ve doğal yapı mesken edinmek isteyen niyet ve imkânları tek bir harita ve dayanışma zemininde buluşturan hareket.">
   <meta property="og:image" content="https://sdmim.com/images/imc-og.jpg">
   <meta property="og:image:secure_url" content="https://sdmim.com/images/imc-og.jpg">
@@ -21,7 +22,7 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="İMC | Kolektif Mesken ve İmece Haritası | SDMIM">
+  <meta name="twitter:title" content="İMC | Kolektif Mesken ve İmece Haritası | Dr. Mimar Serkan Duman">
   <meta name="twitter:description" content="Müstakil ve doğal yapı mesken edinmek isteyen niyet ve imkânları tek bir harita ve dayanışma zemininde buluşturan hareket.">
   <meta name="twitter:image" content="https://sdmim.com/images/imc-og.jpg">
   
@@ -875,18 +876,20 @@
           <a href="https://twitter.com/sdmim" target="_blank" rel="noopener" aria-label="Twitter"><img src="images/twitter.png" alt="Twitter" loading="lazy" draggable="false"></a>
           <a href="https://www.facebook.com/sdmimarchitecture" target="_blank" rel="noopener" aria-label="Facebook"><img src="images/facebook.png" alt="Facebook" loading="lazy" draggable="false"></a>
         </div>
-        <div class="lang-selector" style="font-size:13px; font-weight:500;"><strong style="color:var(--color-terracotta, #de5021);">TR</strong></div>
-        <a href="https://www.zisofa.com/" target="_blank" rel="noopener" class="header-zisofa" title="ZISOFA"><img src="images/zisofa.png" alt="ZISOFA Logo" loading="lazy" draggable="false"></a>
+        <div class="lang-selector" style="font-size:13px; font-weight:500;"><strong style="color:var(--color-terracotta, #de5021);">TR</strong> | <a href="en.html" style="color:#888; text-decoration:none;">EN</a></div>
+        <a href="http://www.zisofa.com/" target="_blank" rel="noopener" class="header-zisofa" title="ZISOFA"><img src="images/zisofa.png" alt="ZISOFA Logo" loading="lazy" draggable="false"></a>
       </div>
     </div>
     <nav class="header-nav" aria-label="Ana Menü">
       <ul class="nav-links">
-        <li><a href="index.html">Ana Sayfa</a></li>
-        <li><a href="makaleler.html">Makaleler &amp; Raporlar</a></li>
-        <li><a href="basin.html">Matbuat &amp; Basın</a></li>
-        <li><a href="sdmimproje.html">SDMİM Arşivi</a></li>
-        <li><a href="dusunce-atlasi.html">Düşünce Atlası</a></li>
-        <li><a href="imc.html" class="active">İMC Haritası</a></li>
+        <li><a href="index.html">SDMIM</a></li>
+        <li><a href="dogal-yapilar.html">Doğal Yapı Rehberi</a></li>
+        <li><a href="projeler.html">Projeler</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="haberler.html">Haberler</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="iletisim-contact.html">İletişim</a></li>
+        <li><a href="imc.html" class="active">İMC</a></li>
       </ul>
     </nav>
   </header>
@@ -1056,7 +1059,7 @@
 
           <div class="form-group">
             <label for="materialPref">Tasavvur Ettiğiniz Fıtrî Yapı Malzemesi & Sistemi *</label>
-            <select id="materialPref" required>
+            <select id="materialPref" required onchange="toggleMaterialOther(this.value)">
               <option value="" disabled selected>Seçiniz</option>
               <option value="Toprak & Kerpiç (Geleneksel Kerpiç / Alker)">Toprak & Kerpiç (Geleneksel Kerpiç / Alker)</option>
               <option value="Sıkıştırılmış Toprak (Rammed Earth / Pisé)">Sıkıştırılmış Toprak (Rammed Earth / Monolitik Pisé)</option>
@@ -1066,7 +1069,9 @@
               <option value="Tabiî Yığma Taş">Tabiî Yığma Taş (Yerel taş işçiliği & kireç/toprak harç)</option>
               <option value="Karma Fıtrî Sistem (Taş Temel/Subasman + Toprak / Ahşap / Saman)">Karma Fıtrî Sistem (Taş Temel/Subasman + Toprak / Ahşap / Saman)</option>
               <option value="Fıtrî / Tabiî Olsun; Kararda Rehberliğe Açığım">Fıtrî / Tabiî Olsun; Malzeme ve Sistem Kararında Rehberliğe Açığım</option>
+              <option value="Diğer Fıtrî Sistem">Diğer Fıtrî Sistem (Lütfen Açıklayınız)</option>
             </select>
+            <input type="text" id="materialOther" placeholder="Tasavvur ettiğiniz fıtrî sistemi yazınız (Örn: Toprak torba / Earthbag, Cob, Bambu...)" style="display:none; margin-top:8px;">
           </div>
 
           <!-- Katkı & Zanaat Kabiliyeti -->
@@ -1097,6 +1102,13 @@
                 <input type="checkbox" name="katki" value="Permakültür / Bahçe">
                 Bahçe, Toprak & Permakültür
               </label>
+              <div style="grid-column: 1 / -1; display:flex; flex-direction:column; gap:6px; margin-top:4px;">
+                <label class="checkbox-label" style="display:flex; align-items:center; gap:8px;">
+                  <input type="checkbox" id="katkiDigerCheck" onchange="toggleKatkiOther(this.checked)">
+                  Diğer İhtisas / Meslekî Zanaat (Belirtiniz)
+                </label>
+                <input type="text" id="katkiDigerText" placeholder="Örn: Harita Mühendisliği, Hukuk, Demir İşçiliği, Aşçılık, Kuyu..." style="display:none; padding:8px 12px; font-size:0.88rem; border:1px solid var(--kenarlik); border-radius:6px; width:100%; box-sizing:border-box;">
+              </div>
             </div>
           </div>
 
@@ -1120,6 +1132,13 @@
                 <input type="checkbox" name="enerji" value="Yağmur Hasadı & Kuyu">
                 Yağmur Hasadı & Kuyu Suyu
               </label>
+              <div style="grid-column: 1 / -1; display:flex; flex-direction:column; gap:6px; margin-top:4px;">
+                <label class="checkbox-label" style="display:flex; align-items:center; gap:8px;">
+                  <input type="checkbox" id="enerjiDigerCheck" onchange="toggleEnerjiOther(this.checked)">
+                  Diğer Altyapı & Çözüm (Belirtiniz)
+                </label>
+                <input type="text" id="enerjiDigerText" placeholder="Örn: Rüzgâr Türbini, Biyogaz, Gri Su Arıtma, Kompost Tuvalet..." style="display:none; padding:8px 12px; font-size:0.88rem; border:1px solid var(--kenarlik); border-radius:6px; width:100%; box-sizing:border-box;">
+              </div>
             </div>
           </div>
 
@@ -1567,6 +1586,40 @@
         .catch(err => console.log("Canlı harita verisi statik modda çalışıyor:", err));
     }
 
+    // Dinamik "Diğer" Alan Açıcılar
+    function toggleMaterialOther(val) {
+      const el = document.getElementById('materialOther');
+      if (val === 'Diğer Fıtrî Sistem') {
+        el.style.display = 'block';
+        el.focus();
+      } else {
+        el.style.display = 'none';
+        el.value = '';
+      }
+    }
+
+    function toggleKatkiOther(checked) {
+      const el = document.getElementById('katkiDigerText');
+      if (checked) {
+        el.style.display = 'block';
+        el.focus();
+      } else {
+        el.style.display = 'none';
+        el.value = '';
+      }
+    }
+
+    function toggleEnerjiOther(checked) {
+      const el = document.getElementById('enerjiDigerText');
+      if (checked) {
+        el.style.display = 'block';
+        el.focus();
+      } else {
+        el.style.display = 'none';
+        el.value = '';
+      }
+    }
+
     // Form Gönderimi (Kayıt)
     function handleFormSubmit(e) {
       e.preventDefault();
@@ -1585,7 +1638,12 @@
       const targetLocation = document.getElementById('targetLocation').value.trim();
       const household = document.getElementById('household').value;
       const landStatus = document.getElementById('landStatus').value;
-      const materialPref = document.getElementById('materialPref') ? document.getElementById('materialPref').value : '';
+      let materialPref = document.getElementById('materialPref') ? document.getElementById('materialPref').value : '';
+      const materialOther = document.getElementById('materialOther') ? document.getElementById('materialOther').value.trim() : '';
+      if (materialPref === 'Diğer Fıtrî Sistem') {
+        materialPref = materialOther ? ("Diğer: " + materialOther) : "Diğer Fıtrî Sistem";
+      }
+
       const neighborhoodPref = document.getElementById('neighborhoodPref').value;
       const usageRhythm = document.getElementById('usageRhythm').value;
       const timeHorizon = document.getElementById('timeHorizon').value;
@@ -1594,8 +1652,19 @@
       // Çoklu Seçim Katkıları Topla
       const katkiList = [];
       document.querySelectorAll('input[name="katki"]:checked').forEach(cb => katkiList.push(cb.value));
+      const katkiDigerCheck = document.getElementById('katkiDigerCheck');
+      const katkiDigerText = document.getElementById('katkiDigerText') ? document.getElementById('katkiDigerText').value.trim() : '';
+      if (katkiDigerCheck && katkiDigerCheck.checked && katkiDigerText) {
+        katkiList.push("İhtisas: " + katkiDigerText);
+      }
+
       const enerjiList = [];
       document.querySelectorAll('input[name="enerji"]:checked').forEach(cb => enerjiList.push(cb.value));
+      const enerjiDigerCheck = document.getElementById('enerjiDigerCheck');
+      const enerjiDigerText = document.getElementById('enerjiDigerText') ? document.getElementById('enerjiDigerText').value.trim() : '';
+      if (enerjiDigerCheck && enerjiDigerCheck.checked && enerjiDigerText) {
+        enerjiList.push("Diğer: " + enerjiDigerText);
+      }
 
       const payload = {
         action: "register",
@@ -1632,6 +1701,12 @@
     function closeModal() {
       document.getElementById('success-modal').style.display = 'none';
       document.getElementById('imece-form').reset();
+      const mOther = document.getElementById('materialOther');
+      if (mOther) { mOther.style.display = 'none'; mOther.value = ''; }
+      const kText = document.getElementById('katkiDigerText');
+      if (kText) { kText.style.display = 'none'; kText.value = ''; }
+      const eText = document.getElementById('enerjiDigerText');
+      if (eText) { eText.style.display = 'none'; eText.value = ''; }
     }
 
     // KVKK Modal İşlemleri
