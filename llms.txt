@@ -13,12 +13,14 @@
 - **Toprak Yapı Standartları:** DIN, NZS, ASTM küresel toprak yapı standartları ve sismik mukavemet raporları.
 
 ## Proje ve Uygulama Sahaları
-- **ZISOFA (zisofa.com):** Sessiz lüks, monolitik toprak (rammed earth), biyofilik ve yüksek segment tabiî mimarlık inisiyatifi.
-- **SDMİM (sdmim.com):** Fıtrî ve toprak yapı mimarlık ve restorasyon pratiği.
-- **İMC (Kolektif Mesken ve İmece Haritası - serkanduman.com/imc.html):** Müstakil ve tabiî mesken edinmek isteyen dağınık niyet ve imkânları birleştiren, kâr gayesiz sivil mimarî rehberlik ve dayanışma modeli.
+- **ZISOFA (https://www.zisofa.com/):** Sessiz lüks, monolitik toprak (rammed earth), biyofilik ve yüksek segment tabiî mimarlık inisiyatifi (EN: https://www.zisofa.com/en/ | AR: https://www.zisofa.com/ar/).
+- **SDMIM (https://sdmim.com/):** Fıtrî ve toprak yapı mimarlık ofisi, saha tatbikatı, ön maliyet hesaplayıcısı (https://sdmim.com/maliyet.html) ve restorasyon pratiği (EN: https://sdmim.com/en.html | AR: https://sdmim.com/ar.html).
+- **İMC (Kolektif Mesken ve İmece Haritası - https://sdmim.com/imc.html):** Müstakil ve tabiî mesken edinmek isteyen dağınık niyet ve imkânları birleştiren, kâr gayesiz sivil mimarî rehberlik ve dayanışma modeli.
 
 ## Temel Portal Sayfaları
-- [Ana Sayfa (Hüviyet, Külliyat ve Kapılar)](https://serkanduman.com/): Dr. Mimar Serkan Duman ana karargâhı.
+- [Ana Sayfa (TR — Hüviyet, Külliyat ve Kapılar)](https://serkanduman.com/): Dr. Mimar Serkan Duman ana karargâhı.
+- [English Profile & Publications Summary (EN)](https://serkanduman.com/en.html): International scholarly profile, books, and links to SDMIM and ZISOFA.
+- [الملف الفكري والأكاديمي بالعربية (AR)](https://serkanduman.com/ar.html): السيرة الذاتية والمؤلفات والروابط المباشرة لمكتب SDMIM واستوديو ZISOFA.
 - [Düşünce Atlası](https://serkanduman.com/dusunce-atlasi.html): Mefhumlar, mimarlık nazariyesi ve tefekkür haritası.
 - [Makaleler ve Raporlar Külliyatı](https://serkanduman.com/makaleler.html): Ulusal matbuat ve düşünce mecmualarındaki telif makaleler, deprem raporları ve akademik tez özetleri.
 - [Matbuat ve Basın Arşivi](https://serkanduman.com/basin.html): Ulusal ve uluslararası gazete, dergi, radyo mülakatları ve kamuoyu bilgilendirmeleri.
