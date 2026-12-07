@@ -42,28 +42,28 @@
                                         {
                                             "type":  "kitap",
                                             "title":  "Doğu-Batı Ayrımında; Aslında Mimarlık Şehircilik ve Sanat",
-                                            "url":  "https://www.sdmim.com",
+                                            "url":  "https://sdmim.com",
                                             "duration":  "KİTAP",
                                             "meta":  "Yayımlanmış Temel Eser"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Turgut Cansever: Şehir, Mekân ve Ahlak Nizamı",
-                                            "url":  "https://www.sdmim.com/post/turgut-cansever",
+                                            "url":  "https://sdmim.com/post/turgut-cansever",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Kuram \u0026 Portre"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Ev ve Mimari: İnsanın Fıtri Barınağı",
-                                            "url":  "https://www.sdmim.com/post/ev-ve-mimari",
+                                            "url":  "https://sdmim.com/post/ev-ve-mimari",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Düşünce"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Katılımcı Belediye İçin Katılımcı Bir Halk Gerek",
-                                            "url":  "https://www.sdmim.com/post/katılımcı-belediye-için-katılımcı-bir-halk-gerek",
+                                            "url":  "https://sdmim.com/post/katılımcı-belediye-için-katılımcı-bir-halk-gerek",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Şehircilik"
                                         },
@@ -399,6 +399,27 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
+                                            "url":  "https://sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Hassan Fathy ve \u0027Fakirler İçin Mimarlık\u0027: İmar Eden Mimarın İzinde",
+                                            "url":  "https://sdmim.com/post/hassan-fathy-ve-fakirler-icin-mimarlik",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Geçicilik, Kerpiç ve Hafıza: Japonya\u0027dan Batı Afrika\u0027ya, Oradan Anadolu\u0027nun \u0027Hayat\u0027ına",
+                                            "url":  "https://sdmim.com/post/gecicilik-kerpic-ve-hafiza-japonya-afrika-anadolu",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Medeniyet \u0026 Hafıza"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
                                             "url":  "https://www.sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
@@ -475,14 +496,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Turgut Cansever: Şehir, Mekân ve Ahlak Nizamı",
-                                            "url":  "https://www.sdmim.com/post/turgut-cansever",
+                                            "url":  "https://sdmim.com/post/turgut-cansever",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Kuram \u0026 Portre"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Ev ve Mimari: İnsanın Fıtri Barınağı",
-                                            "url":  "https://www.sdmim.com/post/ev-ve-mimari",
+                                            "url":  "https://sdmim.com/post/ev-ve-mimari",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Düşünce"
                                         },
@@ -566,9 +587,23 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Kasırgada Dağılan, Yangında Kül Olan Ahşap Evler: ABD Niçin Vazgeçmiyor, Biz Ne Yapmalıyız?",
+                                            "url":  "https://sdmim.com/post/amerikada-ahsap-evler-ve-kerpic-nirengimiz",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Karşılaştırmalı Yapı"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kasırgada Dağılan, Yangında Kül Olan Ahşap Evler: ABD Niçin Vazgeçmiyor, Biz Ne Yapmalıyız?",
                                             "url":  "https://www.sdmim.com/post/amerikada-ahsap-evler-ve-kerpic-nirengimiz",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Karşılaştırmalı Yapı"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Turgut Cansever*",
+                                            "url":  "https://www.sdmim.com/post/turgut-cansever",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
                                         }
                                     ]
                   },
@@ -593,14 +628,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç ve Sıkıştırılmış Toprak (Rammed Earth, Alker) Hakkında Merak Edilenler",
-                                            "url":  "https://www.sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
+                                            "url":  "https://sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Teknik Rehber"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç: Yapı Malzemelerinin Atası",
-                                            "url":  "https://www.sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
+                                            "url":  "https://sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Malzeme"
                                         },
@@ -803,6 +838,27 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Toprak Yapı Sistemleri ve Dünya Ekolleri: On İki Teknikten Saha Hakikatine",
+                                            "url":  "https://sdmim.com/post/toprak-yapi-sistemleri-ve-dunya-ekolleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Hassan Fathy ve \u0027Fakirler İçin Mimarlık\u0027: İmar Eden Mimarın İzinde",
+                                            "url":  "https://sdmim.com/post/hassan-fathy-ve-fakirler-icin-mimarlik",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Yapıda Termal Konfor, Yaz-Kış Isı Dengesi ve %75 Enerji İktisadı",
+                                            "url":  "https://www.sdmim.com/post/toprak-yapida-termal-konfor-ve-enerji-iktisadi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Yapı Sistemleri ve Dünya Ekolleri: On İki Teknikten Saha Hakikatine",
                                             "url":  "https://www.sdmim.com/post/toprak-yapi-sistemleri-ve-dunya-ekolleri",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Portre \u0026 Kuram"
@@ -830,7 +886,7 @@
                                         {
                                             "type":  "kitap",
                                             "title":  "Doğu-Batı Ayrımında; Aslında Mimarlık Şehircilik ve Sanat",
-                                            "url":  "https://www.sdmim.com",
+                                            "url":  "https://sdmim.com",
                                             "duration":  "KİTAP",
                                             "meta":  "Yayımlanmış Temel Eser"
                                         },
@@ -1075,6 +1131,27 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Poundbury: Kadim Şehir Planlama İlkeleriyle Kurulan Alternatif Yerleşim Deneyi",
+                                            "url":  "https://sdmim.com/post/poundbury-kadim-sehir-planlama-ve-alternatif-yerlesim-deneyi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Alternatif Şehircilik"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Geçicilik, Kerpiç ve Hafıza: Japonya\u0027dan Batı Afrika\u0027ya, Oradan Anadolu\u0027nun \u0027Hayat\u0027ına",
+                                            "url":  "https://sdmim.com/post/gecicilik-kerpic-ve-hafiza-japonya-afrika-anadolu",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Medeniyet \u0026 Hafıza"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kasırgada Dağılan, Yangında Kül Olan Ahşap Evler: ABD Niçin Vazgeçmiyor, Biz Ne Yapmalıyız?",
+                                            "url":  "https://sdmim.com/post/amerikada-ahsap-evler-ve-kerpic-nirengimiz",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Karşılaştırmalı Yapı"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Poundbury: Kadim Şehir Planlama İlkeleriyle Kurulan Alternatif Yerleşim Deneyi",
                                             "url":  "https://www.sdmim.com/post/poundbury-kadim-sehir-planlama-ve-alternatif-yerlesim-deneyi",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Alternatif Şehircilik"
@@ -1130,14 +1207,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Turgut Cansever: Şehir, Mekân ve Ahlak Nizamı",
-                                            "url":  "https://www.sdmim.com/post/turgut-cansever",
+                                            "url":  "https://sdmim.com/post/turgut-cansever",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Kuram \u0026 Portre"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Katılımcı Belediye İçin Katılımcı Bir Halk Gerek",
-                                            "url":  "https://www.sdmim.com/post/katılımcı-belediye-için-katılımcı-bir-halk-gerek",
+                                            "url":  "https://sdmim.com/post/katılımcı-belediye-için-katılımcı-bir-halk-gerek",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Şehircilik"
                                         },
@@ -1606,6 +1683,27 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Poundbury: Kadim Şehir Planlama İlkeleriyle Kurulan Alternatif Yerleşim Deneyi",
+                                            "url":  "https://sdmim.com/post/poundbury-kadim-sehir-planlama-ve-alternatif-yerlesim-deneyi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Alternatif Şehircilik"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Ebenezer Howard ve Bahçe-Şehir Nazariyesi: Sanayi Şehrine İtirazın Mirası ve Sınırları",
+                                            "url":  "https://sdmim.com/post/ebenezer-howard-ve-bahce-sehir-teorisi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Şehircilik Nazariyesi"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Cumhuriyet Devri Köy İmarı, Numune Köyleri ve Tepeden Planlamanın İki Asırlık Çıkmazı",
+                                            "url":  "https://sdmim.com/post/cumhuriyet-devri-koy-imari-ve-numune-koyleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Köy İmarı \u0026 Tarih"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Poundbury: Kadim Şehir Planlama İlkeleriyle Kurulan Alternatif Yerleşim Deneyi",
                                             "url":  "https://www.sdmim.com/post/poundbury-kadim-sehir-planlama-ve-alternatif-yerlesim-deneyi",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Alternatif Şehircilik"
@@ -1787,6 +1885,20 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
+                                            "url":  "https://sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Betonsuz Kamu Yapısı: Diyarbakır Ergani İçin Avlulu ve Toprak Kamu Binası Teklifi",
+                                            "url":  "https://sdmim.com/post/betonsuz-kamu-yapisi-ergani-avlulu-toprak-kamu-binasi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Betonsuz Kamu Mimarisi"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
                                             "url":  "https://www.sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
@@ -1814,7 +1926,7 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Mimar Olmayan Bir Mimar: Nail Çakırhan",
-                                            "url":  "https://www.sdmim.com/post/mimar-olmayan-bir-mimar-nail-çakırhan",
+                                            "url":  "https://sdmim.com/post/mimar-olmayan-bir-mimar-nail-çakırhan",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Zanaat \u0026 Portre"
                                         },
@@ -1848,14 +1960,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Mimar Olmayan Bir Mimar: Nail Çakırhan",
-                                            "url":  "https://www.sdmim.com/post/mimar-olmayan-bir-mimar-nail-çakırhan",
+                                            "url":  "https://sdmim.com/post/mimar-olmayan-bir-mimar-nail-çakırhan",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Zanaat \u0026 Portre"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Modern Toprak ve Kerpiç Binalar",
-                                            "url":  "https://www.sdmim.com/post/modern-toprak-kerpic-binalar",
+                                            "url":  "https://sdmim.com/post/modern-toprak-kerpic-binalar",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Çağdaş Mimari"
                                         },
@@ -2323,7 +2435,7 @@
                                         {
                                             "type":  "kitap",
                                             "title":  "Doğu-Batı Ayrımında; Aslında Mimarlık Şehircilik ve Sanat",
-                                            "url":  "https://www.sdmim.com",
+                                            "url":  "https://sdmim.com",
                                             "duration":  "KİTAP",
                                             "meta":  "Yayımlanmış Temel Eser"
                                         },
@@ -2518,7 +2630,7 @@
                                         {
                                             "type":  "kitap",
                                             "title":  "Doğu-Batı Ayrımında; Aslında Mimarlık Şehircilik ve Sanat",
-                                            "url":  "https://www.sdmim.com",
+                                            "url":  "https://sdmim.com",
                                             "duration":  "KİTAP",
                                             "meta":  "Yayımlanmış Temel Eser"
                                         },
@@ -3048,7 +3160,7 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Turgut Cansever: Şehir, Mekân ve Ahlak Nizamı",
-                                            "url":  "https://www.sdmim.com/post/turgut-cansever",
+                                            "url":  "https://sdmim.com/post/turgut-cansever",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Kuram \u0026 Portre"
                                         },
@@ -3184,6 +3296,20 @@
                                             "url":  "https://www.youtube.com/shorts/nsLdLIleBsU",
                                             "duration":  "IA Short",
                                             "meta":  "#CapitalistUrbanism #CitiesForProfit #HumanCenteredUrbanism #CityMorality"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Poundbury: Kadim Şehir Planlama İlkeleriyle Kurulan Alternatif Yerleşim Deneyi",
+                                            "url":  "https://sdmim.com/post/poundbury-kadim-sehir-planlama-ve-alternatif-yerlesim-deneyi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Alternatif Şehircilik"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kendi Evini ve Mahallesini Kurmak: Organik Mahalle Modeli ve Kolektif Barınma",
+                                            "url":  "https://sdmim.com/post/kendi-evini-ve-mahallesini-kurmak-koy-imari-ve-kolektif-barinma",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mahalle \u0026 Kolektif Barınma"
                                         },
                                         {
                                             "type":  "yazi",
@@ -3451,14 +3577,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Turgut Cansever: Şehir, Mekân ve Ahlak Nizamı",
-                                            "url":  "https://www.sdmim.com/post/turgut-cansever",
+                                            "url":  "https://sdmim.com/post/turgut-cansever",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Kuram \u0026 Portre"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Ev ve Mimari: İnsanın Fıtri Barınağı",
-                                            "url":  "https://www.sdmim.com/post/ev-ve-mimari",
+                                            "url":  "https://sdmim.com/post/ev-ve-mimari",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Düşünce"
                                         },
@@ -3801,6 +3927,13 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
+                                            "url":  "https://sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
                                             "url":  "https://www.sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
@@ -3835,21 +3968,21 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Ev ve Mimari: İnsanın Fıtri Barınağı",
-                                            "url":  "https://www.sdmim.com/post/ev-ve-mimari",
+                                            "url":  "https://sdmim.com/post/ev-ve-mimari",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Düşünce"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Neden Doğal Ev? - Sık Sorulan Sorular",
-                                            "url":  "https://www.sdmim.com/post/neden-doğal-ev-sık-sorulan-sorular",
+                                            "url":  "https://sdmim.com/post/neden-doğal-ev-sık-sorulan-sorular",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · SSS Rehberi"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "10 Adımda Doğal ve Güzel Bir Ev Sahibi Olmak",
-                                            "url":  "https://www.sdmim.com/post/10-adımda-doğal-ve-güzel-bir-ev-sahibi-olmak",
+                                            "url":  "https://sdmim.com/post/10-adımda-doğal-ve-güzel-bir-ev-sahibi-olmak",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · İnşaat Rehberi"
                                         },
@@ -4031,6 +4164,20 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
+                                            "url":  "https://sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kendi Evini ve Mahallesini Kurmak: Organik Mahalle Modeli ve Kolektif Barınma",
+                                            "url":  "https://sdmim.com/post/kendi-evini-ve-mahallesini-kurmak-koy-imari-ve-kolektif-barinma",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mahalle \u0026 Kolektif Barınma"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
                                             "url":  "https://www.sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
@@ -4058,49 +4205,49 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Ev ve Mimari: İnsanın Fıtri Barınağı",
-                                            "url":  "https://www.sdmim.com/post/ev-ve-mimari",
+                                            "url":  "https://sdmim.com/post/ev-ve-mimari",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Düşünce"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç ve Sıkıştırılmış Toprak (Rammed Earth, Alker) Hakkında Merak Edilenler",
-                                            "url":  "https://www.sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
+                                            "url":  "https://sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Teknik Rehber"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç: Yapı Malzemelerinin Atası",
-                                            "url":  "https://www.sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
+                                            "url":  "https://sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Malzeme"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Modern Toprak ve Kerpiç Binalar",
-                                            "url":  "https://www.sdmim.com/post/modern-toprak-kerpic-binalar",
+                                            "url":  "https://sdmim.com/post/modern-toprak-kerpic-binalar",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Çağdaş Mimari"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Neden Doğal Ev? - Sık Sorulan Sorular",
-                                            "url":  "https://www.sdmim.com/post/neden-doğal-ev-sık-sorulan-sorular",
+                                            "url":  "https://sdmim.com/post/neden-doğal-ev-sık-sorulan-sorular",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · SSS Rehberi"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "10 Adımda Doğal ve Güzel Bir Ev Sahibi Olmak",
-                                            "url":  "https://www.sdmim.com/post/10-adımda-doğal-ve-güzel-bir-ev-sahibi-olmak",
+                                            "url":  "https://sdmim.com/post/10-adımda-doğal-ve-güzel-bir-ev-sahibi-olmak",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · İnşaat Rehberi"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Afetzedeler İçin Alternatif Bir Mesken Modeli",
-                                            "url":  "https://www.sdmim.com/post/afetzedeler-i-çi-n-alternati-f-bi-rmesken-modeli-1",
+                                            "url":  "https://sdmim.com/post/afetzedeler-i-çi-n-alternati-f-bi-rmesken-modeli-1",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Afet Modeli"
                                         },
@@ -4429,6 +4576,111 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Toprak Yapı Sistemleri ve Dünya Ekolleri: On İki Teknikten Saha Hakikatine",
+                                            "url":  "https://sdmim.com/post/toprak-yapi-sistemleri-ve-dunya-ekolleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
+                                            "url":  "https://sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Evin Hakikati: Fıtrî Faydaları, İktisadî Kudreti ve Zelzele Gerçeği",
+                                            "url":  "https://sdmim.com/post/toprak-evin-hakikati-faydalari-iktisadi-ve-deprem",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Toprak Yapı \u0026 Zelzele"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Şantiyenin Hakikati: Toprak Yapıda Ustalık, Emek ve Mevzuat Duvarı",
+                                            "url":  "https://sdmim.com/post/santiyenin-hakikati-toprak-yapida-ustalik-ve-mevzuat",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Şantiye \u0026 Mevzuat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kendi Evini ve Mahallesini Kurmak: Organik Mahalle Modeli ve Kolektif Barınma",
+                                            "url":  "https://sdmim.com/post/kendi-evini-ve-mahallesini-kurmak-koy-imari-ve-kolektif-barinma",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mahalle \u0026 Kolektif Barınma"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Hassan Fathy ve \u0027Fakirler İçin Mimarlık\u0027: İmar Eden Mimarın İzinde",
+                                            "url":  "https://sdmim.com/post/hassan-fathy-ve-fakirler-icin-mimarlik",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Geçicilik, Kerpiç ve Hafıza: Japonya\u0027dan Batı Afrika\u0027ya, Oradan Anadolu\u0027nun \u0027Hayat\u0027ına",
+                                            "url":  "https://sdmim.com/post/gecicilik-kerpic-ve-hafiza-japonya-afrika-anadolu",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Medeniyet \u0026 Hafıza"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Betonsuz Kamu Yapısı: Diyarbakır Ergani İçin Avlulu ve Toprak Kamu Binası Teklifi",
+                                            "url":  "https://sdmim.com/post/betonsuz-kamu-yapisi-ergani-avlulu-toprak-kamu-binasi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Betonsuz Kamu Mimarisi"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kasırgada Dağılan, Yangında Kül Olan Ahşap Evler: ABD Niçin Vazgeçmiyor, Biz Ne Yapmalıyız?",
+                                            "url":  "https://sdmim.com/post/amerikada-ahsap-evler-ve-kerpic-nirengimiz",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Karşılaştırmalı Yapı"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Mistik bir eko-köy Auroville’e yolculuk",
+                                            "url":  "https://sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Mimar olmayan bir mimar: Nail Çakırhan",
+                                            "url":  "https://sdmim.com/post/mimar-olmayan-bir-mimar-nail-çakırhan",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Alternatif Bir Yapı Malzemesi Olarak Toprak",
+                                            "url":  "https://sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Yapıda Termal Konfor, Yaz-Kış Isı Dengesi ve %75 Enerji İktisadı",
+                                            "url":  "https://www.sdmim.com/post/toprak-yapida-termal-konfor-ve-enerji-iktisadi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Otuz Yıl Borçlanmadan Kendi Toprak Evini Kurmak, Saha Ustalığı ve Köy İmarı",
+                                            "url":  "https://www.sdmim.com/post/kendi-toprak-evini-kurmak-ve-koy-konaklari-tecrubesi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Dünyadan Kadim ve Muasır Toprak Mimarisi: Marakeş Riadları, Suudi Kerpici, Burkina Faso ve Çin",
+                                            "url":  "https://www.sdmim.com/post/dunyadan-cagdas-ve-kadim-toprak-mimarisi-ornekleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Yapı Sistemleri ve Dünya Ekolleri: On İki Teknikten Saha Hakikatine",
                                             "url":  "https://www.sdmim.com/post/toprak-yapi-sistemleri-ve-dunya-ekolleri",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Portre \u0026 Kuram"
@@ -4491,6 +4743,20 @@
                                         },
                                         {
                                             "type":  "yazi",
+                                            "title":  "NEDEN DOĞAL EV? - Sık Sorulan Sorular",
+                                            "url":  "https://www.sdmim.com/post/neden-doğal-ev-sık-sorulan-sorular",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Modern Toprak Binalar",
+                                            "url":  "https://www.sdmim.com/post/modern-toprak-kerpic-binalar",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
                                             "title":  "Mistik bir eko-köy Auroville’e yolculuk",
                                             "url":  "https://www.sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
                                             "duration":  "SDMIM BLOG",
@@ -4505,8 +4771,36 @@
                                         },
                                         {
                                             "type":  "yazi",
+                                            "title":  "Kerpiç: Yapı Malzemelerinin Atası",
+                                            "url":  "https://www.sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kerpiç Yapılar Hakkında Merak Edilenler",
+                                            "url":  "https://www.sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Ev ve Mimari",
+                                            "url":  "https://www.sdmim.com/post/ev-ve-mimari",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
                                             "title":  "Alternatif Bir Yapı Malzemesi Olarak Toprak",
                                             "url":  "https://www.sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "10 Adımda Doğal ve Güzel Bir Ev Sahibi Olmak",
+                                            "url":  "https://www.sdmim.com/post/10-adımda-doğal-ve-güzel-bir-ev-sahibi-olmak",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
                                         }
@@ -4554,14 +4848,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Katılımcı Belediye İçin Katılımcı Bir Halk Gerek",
-                                            "url":  "https://www.sdmim.com/post/katılımcı-belediye-için-katılımcı-bir-halk-gerek",
+                                            "url":  "https://sdmim.com/post/katılımcı-belediye-için-katılımcı-bir-halk-gerek",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Şehircilik"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Mistik Bir Eko-Köy: Auroville’e Yolculuk",
-                                            "url":  "https://www.sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
+                                            "url":  "https://sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Saha Gezisi"
                                         },
@@ -4778,6 +5072,20 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Kendi Evini ve Mahallesini Kurmak: Organik Mahalle Modeli ve Kolektif Barınma",
+                                            "url":  "https://sdmim.com/post/kendi-evini-ve-mahallesini-kurmak-koy-imari-ve-kolektif-barinma",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mahalle \u0026 Kolektif Barınma"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Hassan Fathy ve \u0027Fakirler İçin Mimarlık\u0027: İmar Eden Mimarın İzinde",
+                                            "url":  "https://sdmim.com/post/hassan-fathy-ve-fakirler-icin-mimarlik",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kendi Evini ve Mahallesini Kurmak: Organik Mahalle Modeli ve Kolektif Barınma",
                                             "url":  "https://www.sdmim.com/post/kendi-evini-ve-mahallesini-kurmak-koy-imari-ve-kolektif-barinma",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Mahalle \u0026 Kolektif Barınma"
@@ -4788,6 +5096,13 @@
                                             "url":  "https://www.sdmim.com/post/hassan-fathy-ve-fakirler-icin-mimarlik",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Katılımcı belediye için katılımcı bir halk gerek",
+                                            "url":  "https://www.sdmim.com/post/katılımcı-belediye-için-katılımcı-bir-halk-gerek",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
                                         }
                                     ]
                   },
@@ -4805,35 +5120,35 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Ev ve Mimari: İnsanın Fıtri Barınağı",
-                                            "url":  "https://www.sdmim.com/post/ev-ve-mimari",
+                                            "url":  "https://sdmim.com/post/ev-ve-mimari",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Düşünce"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Neden Doğal Ev? - Sık Sorulan Sorular",
-                                            "url":  "https://www.sdmim.com/post/neden-doğal-ev-sık-sorulan-sorular",
+                                            "url":  "https://sdmim.com/post/neden-doğal-ev-sık-sorulan-sorular",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · SSS Rehberi"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "10 Adımda Doğal ve Güzel Bir Ev Sahibi Olmak",
-                                            "url":  "https://www.sdmim.com/post/10-adımda-doğal-ve-güzel-bir-ev-sahibi-olmak",
+                                            "url":  "https://sdmim.com/post/10-adımda-doğal-ve-güzel-bir-ev-sahibi-olmak",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · İnşaat Rehberi"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Afetzedeler İçin Alternatif Bir Mesken Modeli",
-                                            "url":  "https://www.sdmim.com/post/afetzedeler-i-çi-n-alternati-f-bi-rmesken-modeli-1",
+                                            "url":  "https://sdmim.com/post/afetzedeler-i-çi-n-alternati-f-bi-rmesken-modeli-1",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Afet Modeli"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Mistik Bir Eko-Köy: Auroville’e Yolculuk",
-                                            "url":  "https://www.sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
+                                            "url":  "https://sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Saha Gezisi"
                                         },
@@ -5197,6 +5512,20 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Şantiyenin Hakikati: Toprak Yapıda Ustalık, Emek ve Mevzuat Duvarı",
+                                            "url":  "https://sdmim.com/post/santiyenin-hakikati-toprak-yapida-ustalik-ve-mevzuat",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Şantiye \u0026 Mevzuat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kendi Evini ve Mahallesini Kurmak: Organik Mahalle Modeli ve Kolektif Barınma",
+                                            "url":  "https://sdmim.com/post/kendi-evini-ve-mahallesini-kurmak-koy-imari-ve-kolektif-barinma",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mahalle \u0026 Kolektif Barınma"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Şantiyenin Hakikati: Toprak Yapıda Ustalık, Emek ve Mevzuat Duvarı",
                                             "url":  "https://www.sdmim.com/post/santiyenin-hakikati-toprak-yapida-ustalik-ve-mevzuat",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Şantiye \u0026 Mevzuat"
@@ -5259,6 +5588,27 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Geçicilik, Kerpiç ve Hafıza: Japonya\u0027dan Batı Afrika\u0027ya, Oradan Anadolu\u0027nun \u0027Hayat\u0027ına",
+                                            "url":  "https://sdmim.com/post/gecicilik-kerpic-ve-hafiza-japonya-afrika-anadolu",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Medeniyet \u0026 Hafıza"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Betonsuz Kamu Yapısı: Diyarbakır Ergani İçin Avlulu ve Toprak Kamu Binası Teklifi",
+                                            "url":  "https://sdmim.com/post/betonsuz-kamu-yapisi-ergani-avlulu-toprak-kamu-binasi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Betonsuz Kamu Mimarisi"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Dünyadan Kadim ve Muasır Toprak Mimarisi: Marakeş Riadları, Suudi Kerpici, Burkina Faso ve Çin",
+                                            "url":  "https://www.sdmim.com/post/dunyadan-cagdas-ve-kadim-toprak-mimarisi-ornekleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Geçicilik, Kerpiç ve Hafıza: Japonya\u0027dan Batı Afrika\u0027ya, Oradan Anadolu\u0027nun \u0027Hayat\u0027ına",
                                             "url":  "https://www.sdmim.com/post/gecicilik-kerpic-ve-hafiza-japonya-afrika-anadolu",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Medeniyet \u0026 Hafıza"
@@ -5286,7 +5636,7 @@
                                         {
                                             "type":  "proje",
                                             "title":  "Avlu Evi Projesi · Çanakkale",
-                                            "url":  "https://www.sdmim.com",
+                                            "url":  "https://sdmim.com",
                                             "duration":  "MİMARİ PROJE",
                                             "meta":  "Sıkıştırılmış Toprak \u0026 Taş Avlulu Yaşam"
                                         }
@@ -5313,14 +5663,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç ve Sıkıştırılmış Toprak (Rammed Earth, Alker) Hakkında Merak Edilenler",
-                                            "url":  "https://www.sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
+                                            "url":  "https://sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Teknik Rehber"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Modern Toprak ve Kerpiç Binalar",
-                                            "url":  "https://www.sdmim.com/post/modern-toprak-kerpic-binalar",
+                                            "url":  "https://sdmim.com/post/modern-toprak-kerpic-binalar",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Çağdaş Mimari"
                                         },
@@ -5388,14 +5738,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Mimar Olmayan Bir Mimar: Nail Çakırhan",
-                                            "url":  "https://www.sdmim.com/post/mimar-olmayan-bir-mimar-nail-çakırhan",
+                                            "url":  "https://sdmim.com/post/mimar-olmayan-bir-mimar-nail-çakırhan",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Zanaat \u0026 Portre"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Afetzedeler İçin Alternatif Bir Mesken Modeli",
-                                            "url":  "https://www.sdmim.com/post/afetzedeler-i-çi-n-alternati-f-bi-rmesken-modeli-1",
+                                            "url":  "https://sdmim.com/post/afetzedeler-i-çi-n-alternati-f-bi-rmesken-modeli-1",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Afet Modeli"
                                         },
@@ -5570,6 +5920,20 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Toprak Evin Hakikati: Fıtrî Faydaları, İktisadî Kudreti ve Zelzele Gerçeği",
+                                            "url":  "https://sdmim.com/post/toprak-evin-hakikati-faydalari-iktisadi-ve-deprem",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Toprak Yapı \u0026 Zelzele"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kasırgada Dağılan, Yangında Kül Olan Ahşap Evler: ABD Niçin Vazgeçmiyor, Biz Ne Yapmalıyız?",
+                                            "url":  "https://sdmim.com/post/amerikada-ahsap-evler-ve-kerpic-nirengimiz",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Karşılaştırmalı Yapı"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Evin Hakikati: Fıtrî Faydaları, İktisadî Kudreti ve Zelzele Gerçeği",
                                             "url":  "https://www.sdmim.com/post/toprak-evin-hakikati-faydalari-iktisadi-ve-deprem",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Toprak Yapı \u0026 Zelzele"
@@ -5681,6 +6045,27 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Toprak Evin Hakikati: Fıtrî Faydaları, İktisadî Kudreti ve Zelzele Gerçeği",
+                                            "url":  "https://sdmim.com/post/toprak-evin-hakikati-faydalari-iktisadi-ve-deprem",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Toprak Yapı \u0026 Zelzele"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Betonsuz Kamu Yapısı: Diyarbakır Ergani İçin Avlulu ve Toprak Kamu Binası Teklifi",
+                                            "url":  "https://sdmim.com/post/betonsuz-kamu-yapisi-ergani-avlulu-toprak-kamu-binasi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Betonsuz Kamu Mimarisi"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kerpiç: Yapı Malzemelerinin Atası",
+                                            "url":  "https://sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Evin Hakikati: Fıtrî Faydaları, İktisadî Kudreti ve Zelzele Gerçeği",
                                             "url":  "https://www.sdmim.com/post/toprak-evin-hakikati-faydalari-iktisadi-ve-deprem",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Toprak Yapı \u0026 Zelzele"
@@ -5778,49 +6163,49 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç ve Sıkıştırılmış Toprak (Rammed Earth, Alker) Hakkında Merak Edilenler",
-                                            "url":  "https://www.sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
+                                            "url":  "https://sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Teknik Rehber"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç: Yapı Malzemelerinin Atası",
-                                            "url":  "https://www.sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
+                                            "url":  "https://sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Malzeme"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Modern Toprak ve Kerpiç Binalar",
-                                            "url":  "https://www.sdmim.com/post/modern-toprak-kerpic-binalar",
+                                            "url":  "https://sdmim.com/post/modern-toprak-kerpic-binalar",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Çağdaş Mimari"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Neden Doğal Ev? - Sık Sorulan Sorular",
-                                            "url":  "https://www.sdmim.com/post/neden-doğal-ev-sık-sorulan-sorular",
+                                            "url":  "https://sdmim.com/post/neden-doğal-ev-sık-sorulan-sorular",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · SSS Rehberi"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Alternatif Bir Yapı Malzemesi Olarak Toprak",
-                                            "url":  "https://www.sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
+                                            "url":  "https://sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Ekolojik Yapı"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Afetzedeler İçin Alternatif Bir Mesken Modeli",
-                                            "url":  "https://www.sdmim.com/post/afetzedeler-i-çi-n-alternati-f-bi-rmesken-modeli-1",
+                                            "url":  "https://sdmim.com/post/afetzedeler-i-çi-n-alternati-f-bi-rmesken-modeli-1",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Afet Modeli"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Mistik Bir Eko-Köy: Auroville’e Yolculuk",
-                                            "url":  "https://www.sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
+                                            "url":  "https://sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Saha Gezisi"
                                         },
@@ -6667,6 +7052,90 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Toprak Yapı Sistemleri ve Dünya Ekolleri: On İki Teknikten Saha Hakikatine",
+                                            "url":  "https://sdmim.com/post/toprak-yapi-sistemleri-ve-dunya-ekolleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
+                                            "url":  "https://sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Evin Hakikati: Fıtrî Faydaları, İktisadî Kudreti ve Zelzele Gerçeği",
+                                            "url":  "https://sdmim.com/post/toprak-evin-hakikati-faydalari-iktisadi-ve-deprem",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Toprak Yapı \u0026 Zelzele"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Şantiyenin Hakikati: Toprak Yapıda Ustalık, Emek ve Mevzuat Duvarı",
+                                            "url":  "https://sdmim.com/post/santiyenin-hakikati-toprak-yapida-ustalik-ve-mevzuat",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Şantiye \u0026 Mevzuat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kendi Evini ve Mahallesini Kurmak: Organik Mahalle Modeli ve Kolektif Barınma",
+                                            "url":  "https://sdmim.com/post/kendi-evini-ve-mahallesini-kurmak-koy-imari-ve-kolektif-barinma",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mahalle \u0026 Kolektif Barınma"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Hassan Fathy ve \u0027Fakirler İçin Mimarlık\u0027: İmar Eden Mimarın İzinde",
+                                            "url":  "https://sdmim.com/post/hassan-fathy-ve-fakirler-icin-mimarlik",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Geçicilik, Kerpiç ve Hafıza: Japonya\u0027dan Batı Afrika\u0027ya, Oradan Anadolu\u0027nun \u0027Hayat\u0027ına",
+                                            "url":  "https://sdmim.com/post/gecicilik-kerpic-ve-hafiza-japonya-afrika-anadolu",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Medeniyet \u0026 Hafıza"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Betonsuz Kamu Yapısı: Diyarbakır Ergani İçin Avlulu ve Toprak Kamu Binası Teklifi",
+                                            "url":  "https://sdmim.com/post/betonsuz-kamu-yapisi-ergani-avlulu-toprak-kamu-binasi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Betonsuz Kamu Mimarisi"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kasırgada Dağılan, Yangında Kül Olan Ahşap Evler: ABD Niçin Vazgeçmiyor, Biz Ne Yapmalıyız?",
+                                            "url":  "https://sdmim.com/post/amerikada-ahsap-evler-ve-kerpic-nirengimiz",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Karşılaştırmalı Yapı"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Yapıda Termal Konfor, Yaz-Kış Isı Dengesi ve %75 Enerji İktisadı",
+                                            "url":  "https://www.sdmim.com/post/toprak-yapida-termal-konfor-ve-enerji-iktisadi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Otuz Yıl Borçlanmadan Kendi Toprak Evini Kurmak, Saha Ustalığı ve Köy İmarı",
+                                            "url":  "https://www.sdmim.com/post/kendi-toprak-evini-kurmak-ve-koy-konaklari-tecrubesi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Dünyadan Kadim ve Muasır Toprak Mimarisi: Marakeş Riadları, Suudi Kerpici, Burkina Faso ve Çin",
+                                            "url":  "https://www.sdmim.com/post/dunyadan-cagdas-ve-kadim-toprak-mimarisi-ornekleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Yapı Sistemleri ve Dünya Ekolleri: On İki Teknikten Saha Hakikatine",
                                             "url":  "https://www.sdmim.com/post/toprak-yapi-sistemleri-ve-dunya-ekolleri",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Portre \u0026 Kuram"
@@ -6726,6 +7195,27 @@
                                             "url":  "https://www.sdmim.com/post/amerikada-ahsap-evler-ve-kerpic-nirengimiz",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Karşılaştırmalı Yapı"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Modern Toprak Binalar",
+                                            "url":  "https://www.sdmim.com/post/modern-toprak-kerpic-binalar",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kerpiç: Yapı Malzemelerinin Atası",
+                                            "url":  "https://www.sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kerpiç Yapılar Hakkında Merak Edilenler",
+                                            "url":  "https://www.sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
                                         }
                                     ]
                   },
@@ -6757,21 +7247,21 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç ve Sıkıştırılmış Toprak (Rammed Earth, Alker) Hakkında Merak Edilenler",
-                                            "url":  "https://www.sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
+                                            "url":  "https://sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Teknik Rehber"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Modern Toprak ve Kerpiç Binalar",
-                                            "url":  "https://www.sdmim.com/post/modern-toprak-kerpic-binalar",
+                                            "url":  "https://sdmim.com/post/modern-toprak-kerpic-binalar",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Çağdaş Mimari"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Alternatif Bir Yapı Malzemesi Olarak Toprak",
-                                            "url":  "https://www.sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
+                                            "url":  "https://sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Ekolojik Yapı"
                                         },
@@ -6834,6 +7324,27 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Toprak Yapı Sistemleri ve Dünya Ekolleri: On İki Teknikten Saha Hakikatine",
+                                            "url":  "https://sdmim.com/post/toprak-yapi-sistemleri-ve-dunya-ekolleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Betonsuz Kamu Yapısı: Diyarbakır Ergani İçin Avlulu ve Toprak Kamu Binası Teklifi",
+                                            "url":  "https://sdmim.com/post/betonsuz-kamu-yapisi-ergani-avlulu-toprak-kamu-binasi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Betonsuz Kamu Mimarisi"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Dünyadan Kadim ve Muasır Toprak Mimarisi: Marakeş Riadları, Suudi Kerpici, Burkina Faso ve Çin",
+                                            "url":  "https://www.sdmim.com/post/dunyadan-cagdas-ve-kadim-toprak-mimarisi-ornekleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Yapı Sistemleri ve Dünya Ekolleri: On İki Teknikten Saha Hakikatine",
                                             "url":  "https://www.sdmim.com/post/toprak-yapi-sistemleri-ve-dunya-ekolleri",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Portre \u0026 Kuram"
@@ -6861,16 +7372,23 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç ve Sıkıştırılmış Toprak (Rammed Earth, Alker) Hakkında Merak Edilenler",
-                                            "url":  "https://www.sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
+                                            "url":  "https://sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Teknik Rehber"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Alternatif Bir Yapı Malzemesi Olarak Toprak",
-                                            "url":  "https://www.sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
+                                            "url":  "https://sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Ekolojik Yapı"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Yapı Sistemleri ve Dünya Ekolleri: On İki Teknikten Saha Hakikatine",
+                                            "url":  "https://sdmim.com/post/toprak-yapi-sistemleri-ve-dunya-ekolleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
                                         },
                                         {
                                             "type":  "yazi",
@@ -6895,14 +7413,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç: Yapı Malzemelerinin Atası",
-                                            "url":  "https://www.sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
+                                            "url":  "https://sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Malzeme"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Alternatif Bir Yapı Malzemesi Olarak Toprak",
-                                            "url":  "https://www.sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
+                                            "url":  "https://sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Ekolojik Yapı"
                                         },
@@ -7070,6 +7588,27 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
+                                            "url":  "https://sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Betonsuz Kamu Yapısı: Diyarbakır Ergani İçin Avlulu ve Toprak Kamu Binası Teklifi",
+                                            "url":  "https://sdmim.com/post/betonsuz-kamu-yapisi-ergani-avlulu-toprak-kamu-binasi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Betonsuz Kamu Mimarisi"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kasırgada Dağılan, Yangında Kül Olan Ahşap Evler: ABD Niçin Vazgeçmiyor, Biz Ne Yapmalıyız?",
+                                            "url":  "https://sdmim.com/post/amerikada-ahsap-evler-ve-kerpic-nirengimiz",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Karşılaştırmalı Yapı"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Topraktan Dünya Görüşüne: Fıtrî Hayat, Ruh Huzuru ve Tabiatla Barışmak",
                                             "url":  "https://www.sdmim.com/post/topraktan-dunya-gorusune-fitri-hayat-ve-ruh-huzuru",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Felsefe \u0026 Fıtrî Hayat"
@@ -7104,14 +7643,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Neden Doğal Ev? - Sık Sorulan Sorular",
-                                            "url":  "https://www.sdmim.com/post/neden-doğal-ev-sık-sorulan-sorular",
+                                            "url":  "https://sdmim.com/post/neden-doğal-ev-sık-sorulan-sorular",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · SSS Rehberi"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Alternatif Bir Yapı Malzemesi Olarak Toprak",
-                                            "url":  "https://www.sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
+                                            "url":  "https://sdmim.com/post/alternatif-bir-yapı-malzemesi-olarak-toprak",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Ekolojik Yapı"
                                         },
@@ -7270,21 +7809,21 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç ve Sıkıştırılmış Toprak (Rammed Earth, Alker) Hakkında Merak Edilenler",
-                                            "url":  "https://www.sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
+                                            "url":  "https://sdmim.com/post/kerpic-toprak-yapilar-evler-hakkinda-merak-edilenler",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Teknik Rehber"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç: Yapı Malzemelerinin Atası",
-                                            "url":  "https://www.sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
+                                            "url":  "https://sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Malzeme"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "10 Adımda Doğal ve Güzel Bir Ev Sahibi Olmak",
-                                            "url":  "https://www.sdmim.com/post/10-adımda-doğal-ve-güzel-bir-ev-sahibi-olmak",
+                                            "url":  "https://sdmim.com/post/10-adımda-doğal-ve-güzel-bir-ev-sahibi-olmak",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · İnşaat Rehberi"
                                         },
@@ -7410,6 +7949,27 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Toprak Yapı Sistemleri ve Dünya Ekolleri: On İki Teknikten Saha Hakikatine",
+                                            "url":  "https://sdmim.com/post/toprak-yapi-sistemleri-ve-dunya-ekolleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Portre \u0026 Kuram"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Evin Hakikati: Fıtrî Faydaları, İktisadî Kudreti ve Zelzele Gerçeği",
+                                            "url":  "https://sdmim.com/post/toprak-evin-hakikati-faydalari-iktisadi-ve-deprem",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Toprak Yapı \u0026 Zelzele"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Şantiyenin Hakikati: Toprak Yapıda Ustalık, Emek ve Mevzuat Duvarı",
+                                            "url":  "https://sdmim.com/post/santiyenin-hakikati-toprak-yapida-ustalik-ve-mevzuat",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Şantiye \u0026 Mevzuat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Yapı Sistemleri ve Dünya Ekolleri: On İki Teknikten Saha Hakikatine",
                                             "url":  "https://www.sdmim.com/post/toprak-yapi-sistemleri-ve-dunya-ekolleri",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Portre \u0026 Kuram"
@@ -7444,14 +8004,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Mimar Olmayan Bir Mimar: Nail Çakırhan",
-                                            "url":  "https://www.sdmim.com/post/mimar-olmayan-bir-mimar-nail-çakırhan",
+                                            "url":  "https://sdmim.com/post/mimar-olmayan-bir-mimar-nail-çakırhan",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Zanaat \u0026 Portre"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Kerpiç: Yapı Malzemelerinin Atası",
-                                            "url":  "https://www.sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
+                                            "url":  "https://sdmim.com/post/kerpiç-yapı-malzemelerinin-atası",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Malzeme"
                                         },
@@ -7580,6 +8140,13 @@
                                             "url":  "https://x.com/sdmim/status/1536025987762233344",
                                             "duration":  "@sdmim",
                                             "meta":  "@sdmim"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Şantiyenin Hakikati: Toprak Yapıda Ustalık, Emek ve Mevzuat Duvarı",
+                                            "url":  "https://sdmim.com/post/santiyenin-hakikati-toprak-yapida-ustalik-ve-mevzuat",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Şantiye \u0026 Mevzuat"
                                         },
                                         {
                                             "type":  "yazi",
@@ -7770,6 +8337,13 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Geçicilik, Kerpiç ve Hafıza: Japonya\u0027dan Batı Afrika\u0027ya, Oradan Anadolu\u0027nun \u0027Hayat\u0027ına",
+                                            "url":  "https://sdmim.com/post/gecicilik-kerpic-ve-hafiza-japonya-afrika-anadolu",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Medeniyet \u0026 Hafıza"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Geçicilik, Kerpiç ve Hafıza: Japonya\u0027dan Batı Afrika\u0027ya, Oradan Anadolu\u0027nun \u0027Hayat\u0027ına",
                                             "url":  "https://www.sdmim.com/post/gecicilik-kerpic-ve-hafiza-japonya-afrika-anadolu",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Medeniyet \u0026 Hafıza"
@@ -7838,7 +8412,7 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Afetzedeler İçin Alternatif Bir Mesken Modeli",
-                                            "url":  "https://www.sdmim.com/post/afetzedeler-i-çi-n-alternati-f-bi-rmesken-modeli-1",
+                                            "url":  "https://sdmim.com/post/afetzedeler-i-çi-n-alternati-f-bi-rmesken-modeli-1",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Afet Modeli"
                                         },
@@ -7978,6 +8552,27 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Toprak Evin Hakikati: Fıtrî Faydaları, İktisadî Kudreti ve Zelzele Gerçeği",
+                                            "url":  "https://sdmim.com/post/toprak-evin-hakikati-faydalari-iktisadi-ve-deprem",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Toprak Yapı \u0026 Zelzele"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kendi Evini ve Mahallesini Kurmak: Organik Mahalle Modeli ve Kolektif Barınma",
+                                            "url":  "https://sdmim.com/post/kendi-evini-ve-mahallesini-kurmak-koy-imari-ve-kolektif-barinma",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mahalle \u0026 Kolektif Barınma"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kasırgada Dağılan, Yangında Kül Olan Ahşap Evler: ABD Niçin Vazgeçmiyor, Biz Ne Yapmalıyız?",
+                                            "url":  "https://sdmim.com/post/amerikada-ahsap-evler-ve-kerpic-nirengimiz",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Karşılaştırmalı Yapı"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Toprak Evin Hakikati: Fıtrî Faydaları, İktisadî Kudreti ve Zelzele Gerçeği",
                                             "url":  "https://www.sdmim.com/post/toprak-evin-hakikati-faydalari-iktisadi-ve-deprem",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Toprak Yapı \u0026 Zelzele"
@@ -7995,6 +8590,13 @@
                                             "url":  "https://www.sdmim.com/post/amerikada-ahsap-evler-ve-kerpic-nirengimiz",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Karşılaştırmalı Yapı"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "AFETZEDELER İÇİN ALTERNATİF BİR MESKEN MODELİ 1",
+                                            "url":  "https://www.sdmim.com/post/afetzedeler-i-çi-n-alternati-f-bi-rmesken-modeli-1",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
                                         }
                                     ]
                   },
@@ -8026,14 +8628,14 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "10 Adımda Doğal ve Güzel Bir Ev Sahibi Olmak",
-                                            "url":  "https://www.sdmim.com/post/10-adımda-doğal-ve-güzel-bir-ev-sahibi-olmak",
+                                            "url":  "https://sdmim.com/post/10-adımda-doğal-ve-güzel-bir-ev-sahibi-olmak",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · İnşaat Rehberi"
                                         },
                                         {
                                             "type":  "yazi",
                                             "title":  "Mistik Bir Eko-Köy: Auroville’e Yolculuk",
-                                            "url":  "https://www.sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
+                                            "url":  "https://sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Saha Gezisi"
                                         },
@@ -8166,6 +8768,41 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Poundbury: Kadim Şehir Planlama İlkeleriyle Kurulan Alternatif Yerleşim Deneyi",
+                                            "url":  "https://sdmim.com/post/poundbury-kadim-sehir-planlama-ve-alternatif-yerlesim-deneyi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Alternatif Şehircilik"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Kendi Evini ve Mahallesini Kurmak: Organik Mahalle Modeli ve Kolektif Barınma",
+                                            "url":  "https://sdmim.com/post/kendi-evini-ve-mahallesini-kurmak-koy-imari-ve-kolektif-barinma",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mahalle \u0026 Kolektif Barınma"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Ebenezer Howard ve Bahçe-Şehir Nazariyesi: Sanayi Şehrine İtirazın Mirası ve Sınırları",
+                                            "url":  "https://sdmim.com/post/ebenezer-howard-ve-bahce-sehir-teorisi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Şehircilik Nazariyesi"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Cumhuriyet Devri Köy İmarı, Numune Köyleri ve Tepeden Planlamanın İki Asırlık Çıkmazı",
+                                            "url":  "https://sdmim.com/post/cumhuriyet-devri-koy-imari-ve-numune-koyleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Köy İmarı \u0026 Tarih"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Otuz Yıl Borçlanmadan Kendi Toprak Evini Kurmak, Saha Ustalığı ve Köy İmarı",
+                                            "url":  "https://www.sdmim.com/post/kendi-toprak-evini-kurmak-ve-koy-konaklari-tecrubesi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Poundbury: Kadim Şehir Planlama İlkeleriyle Kurulan Alternatif Yerleşim Deneyi",
                                             "url":  "https://www.sdmim.com/post/poundbury-kadim-sehir-planlama-ve-alternatif-yerlesim-deneyi",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Alternatif Şehircilik"
@@ -8207,7 +8844,7 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Katılımcı Belediye İçin Katılımcı Bir Halk Gerek",
-                                            "url":  "https://www.sdmim.com/post/katılımcı-belediye-için-katılımcı-bir-halk-gerek",
+                                            "url":  "https://sdmim.com/post/katılımcı-belediye-için-katılımcı-bir-halk-gerek",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Şehircilik"
                                         },
@@ -8333,6 +8970,27 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Şantiyenin Hakikati: Toprak Yapıda Ustalık, Emek ve Mevzuat Duvarı",
+                                            "url":  "https://sdmim.com/post/santiyenin-hakikati-toprak-yapida-ustalik-ve-mevzuat",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Şantiye \u0026 Mevzuat"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Cumhuriyet Devri Köy İmarı, Numune Köyleri ve Tepeden Planlamanın İki Asırlık Çıkmazı",
+                                            "url":  "https://sdmim.com/post/cumhuriyet-devri-koy-imari-ve-numune-koyleri",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Köy İmarı \u0026 Tarih"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Betonsuz Kamu Yapısı: Diyarbakır Ergani İçin Avlulu ve Toprak Kamu Binası Teklifi",
+                                            "url":  "https://sdmim.com/post/betonsuz-kamu-yapisi-ergani-avlulu-toprak-kamu-binasi",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Betonsuz Kamu Mimarisi"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Şantiyenin Hakikati: Toprak Yapıda Ustalık, Emek ve Mevzuat Duvarı",
                                             "url":  "https://www.sdmim.com/post/santiyenin-hakikati-toprak-yapida-ustalik-ve-mevzuat",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Şantiye \u0026 Mevzuat"
@@ -8350,6 +9008,13 @@
                                             "url":  "https://www.sdmim.com/post/betonsuz-kamu-yapisi-ergani-avlulu-toprak-kamu-binasi",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Betonsuz Kamu Mimarisi"
+                                        },
+                                        {
+                                            "type":  "yazi",
+                                            "title":  "Katılımcı belediye için katılımcı bir halk gerek",
+                                            "url":  "https://www.sdmim.com/post/katılımcı-belediye-için-katılımcı-bir-halk-gerek",
+                                            "duration":  "SDMIM BLOG",
+                                            "meta":  "sdmim.com · Mimari \u0026 Tefekkür"
                                         }
                                     ]
                   },
@@ -8485,7 +9150,7 @@
                                         {
                                             "type":  "yazi",
                                             "title":  "Mistik Bir Eko-Köy: Auroville’e Yolculuk",
-                                            "url":  "https://www.sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
+                                            "url":  "https://sdmim.com/post/mistik-bir-eko-köy-auroville-e-yolculuk",
                                             "duration":  "SDMIM BLOG",
                                             "meta":  "sdmim.com · Saha Gezisi"
                                         }
