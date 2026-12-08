@@ -159,8 +159,17 @@
         var currentHost = host.replace(/^www\./, '');
         if (targetHost && targetHost !== currentHost) {
           sendEvent('outbound_click', { target_domain: targetHost, link_url: href, page_path: window.location.pathname });
+          if (targetHost === 'zisofa.com') {
+            sendEvent('sdmim_to_zisofa', { source_domain: currentHost, page_path: window.location.pathname });
+          }
         }
       } catch (err) {}
+    }
+
+    // İMC sayfasından ön maliyet hesaplayıcısına geçiş takibi
+    var pLower = (window.location.pathname || '').toLowerCase();
+    if ((pLower.indexOf('imc') !== -1 || pLower.indexOf('imece') !== -1) && lower.indexOf('maliyet') !== -1) {
+      sendEvent('imc_to_maliyet', { page_path: window.location.pathname });
     }
   }, true);
 
@@ -178,12 +187,35 @@
   }, { passive: true });
 
   // Ön maliyet sayfası etkileşim takibi
-  if (window.location.pathname.indexOf('maliyet') !== -1) {
+  var curPath = (window.location.pathname || '').toLowerCase();
+  if (curPath.indexOf('maliyet') !== -1) {
     var costSent = false;
     document.addEventListener('change', function () {
       if (costSent) return;
       costSent = true;
       sendEvent('cost_calculate', { page_path: window.location.pathname });
+    }, true);
+  }
+
+  // İMC sayfası form ve harita etkileşim takibi
+  if (curPath.indexOf('imc') !== -1 || curPath.indexOf('imece') !== -1) {
+    var imcFormSent = false;
+    var imcMapSent = false;
+    document.addEventListener('focusin', function (e) {
+      if (imcFormSent) return;
+      var tag = e.target && e.target.tagName ? e.target.tagName.toLowerCase() : '';
+      if (tag === 'input' || tag === 'select' || tag === 'textarea') {
+        imcFormSent = true;
+        sendEvent('imc_form_start', { page_path: window.location.pathname });
+      }
+    }, true);
+    document.addEventListener('click', function (e) {
+      if (imcMapSent) return;
+      var el = e.target && e.target.closest ? e.target.closest('#map, .leaflet-container, [id*="map"], [class*="map"]') : null;
+      if (el) {
+        imcMapSent = true;
+        sendEvent('imc_map_interact', { page_path: window.location.pathname });
+      }
     }, true);
   }
 })();
