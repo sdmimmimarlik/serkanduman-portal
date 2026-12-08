@@ -1,6 +1,5 @@
-# serkanduman.com Robots & Crawler Policy
-# Dr. Mimar Serkan Duman | Mimarlık Tarihi ve Nazariyesi
-
+# Dr. Serkan Duman Portal (serkanduman.com) - Arama Motorlari ve Yapay Zeka (GEO/AIO) Tarayici Politikasi
+# Managed by SEO-GEO Motor v1.1.0
 User-agent: *
 Allow: /
 Disallow: /backups/
@@ -8,26 +7,104 @@ Disallow: /*.ps1$
 Disallow: /*.py$
 Disallow: /template_*.html
 
-# Modern AI Search Crawlers (Perplexity, OpenAI, Anthropic, Google, Apple)
+User-agent: Googlebot
+Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
+
+User-agent: Bingbot
+Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
+
 User-agent: GPTBot
 Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
+
+User-agent: GoogleOther
+Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
 
-# Sitemap & LLM Discovery
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
+
+User-agent: CCBot
+Allow: /
+Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
+
 Sitemap: https://serkanduman.com/sitemap.xml
-# LLM Knowledge Hub: https://serkanduman.com/llms.txt
-# Full Külliyat: https://serkanduman.com/llms-full.txt
+# AI Knowledge Hub: https://serkanduman.com/llms.txt
+# AI Full Archive: https://serkanduman.com/llms-full.txt
