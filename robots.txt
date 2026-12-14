@@ -1,5 +1,6 @@
-# Dr. Serkan Duman Portal (serkanduman.com) - Arama Motorlari ve Yapay Zeka (GEO/AIO) Tarayici Politikasi
-# Managed by SEO-GEO Motor v1.1.0
+# Dr. Serkan Duman Portal (serkanduman.com) - Arama Motorlari ve Yapay Zeka (GEO/AIO) + Resim Koruma Politikasi
+# Managed by SEO-GEO & AI Shield v1.2.0
+# Metin ve makaleler yapay zeka aramalarina aciktir; sahsi ve eser fotograflari (/images/) yapay zeka kazimasina kapalidir.
 User-agent: *
 Allow: /
 Disallow: /backups/
@@ -14,6 +15,10 @@ Disallow: /*.ps1$
 Disallow: /*.py$
 Disallow: /template_*.html
 
+User-agent: Googlebot-Image
+Allow: /
+Disallow: /backups/
+
 User-agent: Bingbot
 Allow: /
 Disallow: /backups/
@@ -23,6 +28,7 @@ Disallow: /template_*.html
 
 User-agent: GPTBot
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
@@ -30,6 +36,7 @@ Disallow: /template_*.html
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
@@ -37,6 +44,7 @@ Disallow: /template_*.html
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
@@ -44,6 +52,7 @@ Disallow: /template_*.html
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
@@ -51,6 +60,7 @@ Disallow: /template_*.html
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
@@ -58,6 +68,7 @@ Disallow: /template_*.html
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
@@ -65,6 +76,7 @@ Disallow: /template_*.html
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
@@ -72,6 +84,7 @@ Disallow: /template_*.html
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
@@ -79,6 +92,7 @@ Disallow: /template_*.html
 
 User-agent: GoogleOther
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
@@ -86,6 +100,7 @@ Disallow: /template_*.html
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
@@ -93,6 +108,7 @@ Disallow: /template_*.html
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
@@ -100,6 +116,7 @@ Disallow: /template_*.html
 
 User-agent: CCBot
 Allow: /
+Disallow: /images/
 Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
