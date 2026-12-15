@@ -1,6 +1,6 @@
-# Dr. Serkan Duman Portal (serkanduman.com) - Arama Motorlari ve Yapay Zeka (GEO/AIO) + Resim Koruma Politikasi
-# Managed by SEO-GEO & AI Shield v1.2.0
-# Metin ve makaleler yapay zeka aramalarina aciktir; sahsi ve eser fotograflari (/images/) yapay zeka kazimasina kapalidir.
+# Dr. Serkan Duman Portal (serkanduman.com) - Arama Motorlari, Yapay Zeka (GEO/AIO) ve Resim Koruma Politikasi
+# Managed by Trilogy SEO-GEO Motor v2.0.0
+# Metin ve bilgi sayfaları yapay zekâ aramalarına açıktır; şahsî ve proje fotoğrafları (/images/) yapay zekâ kazımasına kapalıdır.
 User-agent: *
 Allow: /
 Disallow: /backups/
@@ -18,6 +18,9 @@ Disallow: /template_*.html
 User-agent: Googlebot-Image
 Allow: /
 Disallow: /backups/
+Disallow: /*.ps1$
+Disallow: /*.py$
+Disallow: /template_*.html
 
 User-agent: Bingbot
 Allow: /
@@ -121,6 +124,21 @@ Disallow: /backups/
 Disallow: /*.ps1$
 Disallow: /*.py$
 Disallow: /template_*.html
+
+User-agent: ImagesiftBot
+Disallow: /
+
+User-agent: img2dataset
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
 
 Sitemap: https://serkanduman.com/sitemap.xml
 # AI Knowledge Hub: https://serkanduman.com/llms.txt
