@@ -1369,7 +1369,7 @@
 
         card.innerHTML = `
           <div>
-            <div class="flex items-center justify-between text-xs font-mono text-zinc-400 mb-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-zinc-400 mb-3">
               <span class="px-2 py-0.5 rounded bg-zinc-800 border border-zinc-700 text-zinc-300 font-semibold">${art.format}</span>
               <span class="text-zinc-400 font-mono text-[11px]">
                 ${art.read_time}
@@ -1391,15 +1391,15 @@
               ${art.pdf_url ? '<span class="pdf-badge-in-card text-[11px] font-mono px-2 py-0.5 rounded bg-[#d97746]/20 border border-[#d97746]/50 text-[#f5d09b] font-semibold">📄 Açık Kaynak PDF</span>' : ''}
             </div>
 
-            <div class="pt-3 border-t border-zinc-800 flex items-center justify-between text-xs font-mono font-semibold text-zinc-300 group-hover:text-white transition">
+            <div class="pt-3 border-t border-zinc-800 flex flex-wrap items-center justify-between gap-2 text-xs font-mono font-semibold text-zinc-300 group-hover:text-white transition">
               ${art.is_report 
-                ? '<span class="text-[#f5d09b] font-bold">Raporu &amp; Çizimleri İncele &rarr;</span>' 
+                ? '<span class="text-[#f5d09b] font-bold whitespace-nowrap">Raporu &amp; Çizimleri İncele &rarr;</span>' 
                 : (art.format && (art.format.indexOf('Kitap') !== -1 || art.format.indexOf('Roman') !== -1)
-                  ? '<span class="text-[#f5d09b] font-bold">Eseri &amp; İncelemeyi Oku &rarr;</span>'
+                  ? '<span class="text-[#f5d09b] font-bold whitespace-nowrap">Eseri &amp; İncelemeyi Oku &rarr;</span>'
                   : ((art.tags && art.tags.indexOf('milli_matbuat') !== -1)
-                    ? '<span class="text-[#f5d09b] font-bold">Yazıyı / Söyleşiyi Oku &rarr;</span>'
-                    : '<span>Makaleyi Oku &rarr;</span>'))}
-              <span class="text-zinc-500">Dr. Mimar Serkan Duman</span>
+                    ? '<span class="text-[#f5d09b] font-bold whitespace-nowrap">Yazıyı / Söyleşiyi Oku &rarr;</span>'
+                    : '<span class="whitespace-nowrap">Makaleyi Oku &rarr;</span>'))}
+              <span class="text-zinc-500 whitespace-nowrap">Dr. Mimar Serkan Duman</span>
             </div>
           </div>
         `;
