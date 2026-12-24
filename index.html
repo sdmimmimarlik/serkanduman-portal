@@ -352,7 +352,7 @@
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 
       <!-- KAPI 1: DÜŞÜNCE & KURAM -->
-      <div id="door-1" onclick="toggleDoor(1)" class="monolith-door active cursor-pointer rounded-xl p-5 sm:p-8 flex flex-col justify-between items-center text-center min-h-[290px] sm:min-h-[420px] group">
+      <div id="door-1" onclick="toggleDoor(1)" class="monolith-door cursor-pointer rounded-xl p-5 sm:p-8 flex flex-col justify-between items-center text-center min-h-[290px] sm:min-h-[420px] group">
         <div class="w-full flex items-center justify-between text-xs font-mono text-zinc-300 font-bold tracking-widest uppercase">
           <span>01</span>
           <span>ZİHİN</span>
@@ -423,7 +423,7 @@
     </div>
 
     <!-- TIKLANINCA ALTTAN AÇILAN NET & PARLAK MUHTEVA HAVUZU -->
-    <div id="detail-panel" class="mt-8 p-4 sm:p-8 rounded-xl border-2 border-zinc-700 bg-[#14151a] relative shadow-2xl transition-all duration-300">
+    <div id="detail-panel" class="hidden mt-8 p-4 sm:p-8 rounded-xl border-2 border-zinc-700 bg-[#14151a] relative shadow-2xl transition-all duration-300">
       
       <button onclick="closeDoor()" class="absolute top-4 sm:top-5 right-4 sm:right-5 text-zinc-300 hover:text-white text-xs font-mono font-bold px-2.5 py-1.5 bg-zinc-800 rounded border border-zinc-600 z-10">
         ✕ KAPAT
@@ -432,7 +432,7 @@
       <!-- 1. KAPI GERÇEK İÇERİKLERİ -->
 
       <!-- 1. KAPI GERÇEK İÇERİKLERİ -->
-      <div id="panel-1" class="space-y-6">
+      <div id="panel-1" class="hidden space-y-6">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-zinc-700 pr-20 sm:pr-24">
           <div>
             <span class="text-xs font-mono font-bold text-[#e6b87d]">KAPI I &middot; ZİHİN &middot; ARŞİV</span>
@@ -2353,7 +2353,7 @@
   </div>
 
   <script>
-    let currentDoor = 1;
+    let currentDoor = null;
 
     function toggleDoor(num) {
       const panel = document.getElementById('detail-panel');
